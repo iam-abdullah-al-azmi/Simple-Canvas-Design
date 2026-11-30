@@ -22,3 +22,14 @@
 ![Canvas 20](Canvas/Canvas_20.png)
 ![Canvas 21](Canvas/Canvas_21.png)
 ![Canvas 22](Canvas/Canvas_22.png)
+![Canvas 23](Canvas/Canvas_23.png)
+![Canvas 24](Canvas/Canvas_24.png)
+![Canvas 25](Canvas/Canvas_25.png)
+
+## Acknowledgements
+
+I am really grateful to [Canva](https://www.canva.com/) for their free tier
+opportunity in the design tools or in the design app. I also grateful to
+[GitHub](https://github.com/) for their opportunity to host these canvas. Moreover,
+I am grateful to the person who developed the [Git](https://git-scm.com/). The version
+control system allowed me to keep track of the designs.
